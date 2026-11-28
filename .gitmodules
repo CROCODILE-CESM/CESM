@@ -91,10 +91,10 @@
 
 [submodule "cdeps"]
         path = components/cdeps
-        url = https://github.com/ESCOMP/CDEPS
-        fxDONOTUSEurl = https://github.com/ESCOMP/CDEPS
+        url = https://github.com/CROCODILE-CESM/CDEPS
+        fxDONOTUSEurl = https://github.com/CROCODILE-CESM/CDEPS
         fxrequired = ToplevelRequired
-        fxtag = cdeps1.0.101
+        fxtag = cdeps1_0_113.crocodile_003
 
 [submodule "cmeps"]
         path = components/cmeps
